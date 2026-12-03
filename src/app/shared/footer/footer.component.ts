@@ -72,8 +72,8 @@ import { RouterLink } from '@angular/router';
       <span>&copy; {{ year }} Sassy Salon. All rights reserved.</span>
       <span>
     Website by
-    <a href="https://shreyash-gurav.netlify.app/" target="_blank" rel="noopener" style="color:var(--secondary);">
-      Shreyash Gurav
+    <a href="https://tech-qin.vercel.app" target="_blank" rel="noopener" style="color:var(--secondary);">
+      TechQ
     </a>
   </span>
     </div>
